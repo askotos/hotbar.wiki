@@ -1,6 +1,6 @@
 Welcome to the hotbar wiki!
 
-hotbar is mod for MineTest, MT for short.
+hotbar is a mod for MineTest, MT for short.
 
 If you do not konw what MineTest is, I will tell you that it is just a great voxel game.
 
