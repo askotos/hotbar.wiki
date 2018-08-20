@@ -9,5 +9,5 @@ If you do not know any of them, well.. you make it harder and harder for me...
 I will just tell you to go download it and be prepared to get lost in huge worlds where you might quickly become an expert in survival and / or building stuff from cabins to whole cities and reigns...
 
 
-#So?
+### So?
 Hotbar provides a way to manage the hotbar size when you play.
