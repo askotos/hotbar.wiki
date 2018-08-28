@@ -13,3 +13,4 @@ I will just tell you to go download it and be prepared to get lost in huge world
 
 ### So?
 Hotbar provides a way to manage the hotbar slots size when you play.
+It is a small mod (some sort of add-on) and I am particularly proud of it because it is my first one, my first contribution to the great MT community.
